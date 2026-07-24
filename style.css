@@ -1,0 +1,35 @@
+body {
+    background-color:rgb(131, 0, 0);
+
+}
+
+.title {
+    background-color: rgb(211, 7, 0);
+    color: yellow;
+    text-align:center
+}
+
+.foto1 {
+    width: 280px;
+    height: 425px;
+}
+
+.foto2 {
+    width: 280px;
+    height: 425px;
+    position: absolute;
+    right: 50px;
+    top:  125px;
+}
+
+video {
+    border-radius: 5%;
+    position: absolute;
+    top: 80px;
+    left: 425px;
+}
+
+video:hover {
+    background-color: crimson;
+    
+}
